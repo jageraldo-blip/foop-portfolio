@@ -76,7 +76,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 5: Inheritance
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [Book](https://github.com/jageraldo-blip/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Book.java) and [CoopItem](https://github.com/jageraldo-blip/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java) and [main](https://github.com/jageraldo-blip/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Main.java) and [Uniform](https://github.com/jageraldo-blip/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Uniform.java)
 
 ---
 
