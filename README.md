@@ -38,7 +38,7 @@ Hi! I'm **Joshua**. In two or three sentences, tell the reader who you are and w
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
+Before this strand, I thought programming was
 Now, programming for me is ...
 
 ### The program I'm proudest of
@@ -56,12 +56,12 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [link to the file](https://github.com/jageraldo-blip/foop-portfolio/blob/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Geraldo.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [link to the file](https://github.com/jageraldo-blip/foop-portfolio/blob/main/02-Control-Structures/Nested%20Loops%2C%20break%20and%20continue/PE%20Workout%20Counter/Geraldo.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
