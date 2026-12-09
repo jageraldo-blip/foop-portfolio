@@ -71,7 +71,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [CoopItem](https://github.com/jageraldo-blip/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java) and [main](https://github.com/jageraldo-blip/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/Main.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
