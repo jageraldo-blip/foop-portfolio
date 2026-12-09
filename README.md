@@ -66,7 +66,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [link to the file](https://github.com/jageraldo-blip/foop-portfolio/blob/main/03-Method-and-Arrays/Grade%20Classificiation/Geraldo.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
